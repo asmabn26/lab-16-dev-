@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Theme Bleu Professionnel (pas de mauve) -->
+    <color name="primary">#1D4ED8</color>
+    <color name="primary_variant">#1E40AF</color>
+    <color name="secondary">#0891B2</color>
+    <color name="background">#F8FAFC</color>
+    <color name="text_main">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+
+    <!-- Badge Running (Vert pour l'activité) -->
+    <color name="badge_running_bg">#DCFCE7</color>
+    <color name="badge_running_text">#15803D</color>
+    <color name="badge_running_stroke">#BBF7D0</color>
+
+    <!-- Badge Stopped (Gris) -->
+    <color name="badge_stopped_bg">#F1F5F9</color>
+    <color name="badge_stopped_text">#475569</color>
+    <color name="badge_stopped_stroke">#E2E8F0</color>
+</resources>
